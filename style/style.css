@@ -1,0 +1,10 @@
+@import "menubar.css";
+@import "titlebar.css";
+@import "editor.css";
+@import "statusbar.css";
+@import "find.css";
+
+window {
+    padding: 0;
+    font-size: 17px;
+}

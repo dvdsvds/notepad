@@ -1,0 +1,6 @@
+# clangd. compile_commands.json is written by stoke.
+CompileFlags:
+  CompilationDatabase: .
+
+Diagnostics:
+  Suppress: [ovl_no_viable_conversion_in_cast]

@@ -1,0 +1,7 @@
+{
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": ["--query-driver=C:/msys64/ucrt64/bin/g++*", "--header-insertion=never"],
+    "editor.inlayHints.enabled": "off",
+    "[cpp]": { "editor.autoClosingQuotes": "never" },
+    "[c]": { "editor.autoClosingQuotes": "never" }
+}

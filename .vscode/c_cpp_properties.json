@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "stoke",
+            "compileCommands": "${workspaceFolder}/compile_commands.json",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/.stoke/packages/cx-cpp/gui/b765acee7eb7c9a86f344faa2ed5dbd932401f37/include"
+            ],
+            "defines": [],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.EXE",
+            "cppStandard": "c++20"
+        }
+    ],
+    "version": 4
+}

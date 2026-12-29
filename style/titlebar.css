@@ -1,0 +1,62 @@
+titlebar {
+    height: 40px;
+    padding: 0 0 0 10px;
+    gap: 4px;
+    background: #f3f3f3;
+}
+
+titlebar icon {
+    width: 16px;
+    height: 16px;
+    color: #1b1b1b;
+}
+
+tabbar {
+    gap: 2px;
+}
+
+tabbutton {
+    padding: 6px 10px 6px 14px;
+    gap: 8px;
+    min-width: 160px;
+    border-radius: 8px 8px 0 0;
+    font-size: 16px;
+    color: #4a4a4a;
+}
+
+tabbutton:hover {
+    background: #e9e9e9;
+}
+
+tabbutton:checked {
+    background: #ffffff;
+    color: #1b1b1b;
+}
+
+tabbutton::close {
+    color: #6e6e6e;
+}
+
+tabbutton::close:hover {
+    color: #1b1b1b;
+}
+
+#add-tab {
+    padding: 6px;
+    border-radius: 4px;
+    background: transparent;
+}
+
+#add-tab:hover {
+    background: #e6e6e6;
+}
+
+titlebar::minimize:hover,
+titlebar::maximize:hover {
+    background: #e6e6e6;
+}
+
+titlebar::close:hover {
+    background: #e5484d;
+    color: #ffffff;
+}

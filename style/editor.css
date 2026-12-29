@@ -1,0 +1,20 @@
+pages {
+    flex: 1;
+}
+
+textarea {
+    flex: 1;
+    border: none;
+    border-radius: 0;
+    padding: 12px 16px;
+}
+
+pages {
+    flex: 1;
+}
+
+.doc {
+    flex: 1;
+    border: none;
+    border-radius: 0;
+}

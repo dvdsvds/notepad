@@ -1,0 +1,50 @@
+menubar {
+    padding: 2px 4px;
+    gap: 2px;
+    background: #f3f3f3;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+menu {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+menu:hover {
+    background: #e6e6e6;
+}
+
+menu::popup {
+    min-width: 240px;
+    padding: 4px;
+    background: #f9f9f9;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.14);
+}
+
+item {
+    padding: 7px 12px;
+    gap: 12px;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+item:hover {
+    background: #ebebeb;
+}
+
+item:disabled {
+    color: #a0a0a0;
+}
+
+item::shortcut {
+    color: #6e6e6e;
+    font-size: 13px;
+}
+
+item:disabled::shortcut { color: #b8b8b8; }
+item::arrow { color: #6e6e6e; }
+item::mark { color: transparent; }
+item:checked::mark { color: currentColor; }

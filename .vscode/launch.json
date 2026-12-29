@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug comfyc",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/.stoke/build/debug/comfyc.exe",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "stoke build",
+            "MIMode": "gdb"
+        }
+    ]
+}

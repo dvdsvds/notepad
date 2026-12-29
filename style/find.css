@@ -1,0 +1,18 @@
+#find-bar {
+    position: absolute;
+    top: 8px;
+    right: 24px;
+    gap: 6px;
+    padding: 8px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+#find-row, #replace-row {
+    gap: 6px;
+}
+
+#find-text, #replace-text {
+    width: 220px;
+}

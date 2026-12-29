@@ -1,1 +1,3 @@
 ﻿build/
+.stoke/
+compile_commands.json

@@ -20,23 +20,28 @@ static void openPath(Ui& ui, const std::string& path) {
     pushRecent(path);
     ui.change("recent", recentFiles());
 }
+
 static void clearRecentList(Ui& ui) {
     clearRecent();
     ui.change("recent", std::vector<std::string>{});
 }
+
 static void savedAs(Ui& ui, const std::string& path, int idx) {
     if (path.empty() || !writeText(path, ui.findPages("documents").findTextarea(idx).getText())) return;
     TabBar tabs = ui.findTabBar("tabs");
     tabs.setDirty(idx, false);
+    ui.findPages("documents").findTextarea(idx).setSaved();
     tabs.setData(idx, path);
     tabs.setTitle(idx, path.substr(path.find_last_of("\\/") + 1));
     pushRecent(path);
     ui.change("recent", recentFiles());
 }
+
 static void saveAs(Ui& ui) {
     int idx = ui.getIndex("tabs");
     ui.saveFile({{"Text documents", "txt"}, {"All files", "*"}}, ui.findTabBar("tabs").getTitle(idx), savedAs, idx);
 }
+
 static void save(Ui& ui) {
     int idx = ui.getIndex("tabs");
     TabBar tabs = ui.findTabBar("tabs");
@@ -44,7 +49,9 @@ static void save(Ui& ui) {
     if (path.empty()) return saveAs(ui);
     if (!writeText(path, ui.findPages("documents").findTextarea(idx).getText())) return;
     tabs.setDirty(idx, false);
+    ui.findPages("documents").findTextarea(idx).setSaved();
 }
+
 static void saveAll(Ui& ui) {
     TabBar tabs = ui.findTabBar("tabs");
     Pages documents = ui.findPages("documents");
@@ -56,17 +63,20 @@ static void saveAll(Ui& ui) {
             if (untitled < 0) untitled = i;
             continue;
         }
-        if (writeText(path, documents.findTextarea(i).getText())) tabs.setDirty(i, false);
+        if (writeText(path, documents.findTextarea(i).getText())) { tabs.setDirty(i, false); documents.findTextarea(i).setSaved(); }
     }
     if (untitled < 0) return;
     ui.change("tabs", untitled);
     saveAs(ui);
 }
+
 static void closeTab(Ui& ui) {
     TabBar tabs = ui.findTabBar("tabs");
     if (tabs.getCount() > 0) tabs.close(ui.getIndex("tabs"));
 }
+
 static TextArea current(Ui& ui) { return ui.findPages("documents").findTextarea(nullptr); }
+
 static void updateEdit(Ui& ui) {
     TextArea editor = current(ui);
     bool selected = !editor.getSelection().empty();
@@ -75,6 +85,7 @@ static void updateEdit(Ui& ui) {
     ui.setEnabled("copy", selected);
     ui.setEnabled("del", selected);
 }
+
 static void timeDate(Ui& ui) {
     std::time_t now = std::time(nullptr);
     std::tm local{};
@@ -82,18 +93,22 @@ static void timeDate(Ui& ui) {
     int hour = local.tm_hour % 12 == 0 ? 12 : local.tm_hour % 12;
     current(ui).replace(std::format("{}:{:02} {} {}/{}/{}", hour, local.tm_min, local.tm_hour < 12 ? "AM" : "PM", local.tm_mon + 1, local.tm_mday, local.tm_year + 1900));
 }
+
 static void wordWrap(Ui& ui) {
     Pages documents = ui.findPages("documents");
     bool on = ui.getChecked("word-wrap");
     for (int i = 0; i < documents.getCount(); ++i) documents.findTextarea(i).setWordWrap(on);
 }
+
 static void showZoom(Ui& ui, int per) { ui.change("zoom", std::to_string(per) + "%"); }
+
 static void zoomAll(Ui& ui, int delta) {
     Pages documents = ui.findPages("documents");
     int next = delta = 0 ? 100 : current(ui).getZoom() + delta;
     for (int i = 0; i < documents.getCount(); ++i) documents.findTextarea(i).setZoom(next);
     showZoom(ui, current(ui).getZoom());
 }
+
 static void wheelZoom(Ui& ui, int page) {
     Pages documents = ui.findPages("documents");
     int per = documents.findTextarea(page).getZoom();
@@ -158,7 +173,7 @@ Component menubar() {
                     {"view", nullptr},
                     "View",
                     submenu(
-                        {"zoom", nullptr},
+                        {nullptr, nullptr},
                         "Zoom",
                         item({"zoom-in", nullptr}, "Zoom in", nullptr),
                         item({"zoom-out", nullptr}, "Zoom out", nullptr),
@@ -225,7 +240,7 @@ Component menubar() {
             ui.setShortcut("zoom-in", "Ctrl+Plus");
             ui.onClick("zoom-in", zoomAll, 10);
 
-            ui.setShortcut("zoom-out", "Ctrl+Minux");
+            ui.setShortcut("zoom-out", "Ctrl+Minus");
             ui.onClick("zoom-out", zoomAll, -10);
 
             ui.setShortcut("zoom-reset", "Ctrl+0");

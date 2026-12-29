@@ -1,157 +1,157 @@
 [
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\find.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\find.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\find.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\find.cpp",
   "file": "C:/dev/comfyc/comfyc/src/dialogs/find.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/dialogs/find.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\font.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\font.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\font.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\font.cpp",
   "file": "C:/dev/comfyc/comfyc/src/dialogs/font.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/dialogs/font.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\goto.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\goto.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\dialogs\\goto.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\dialogs\\goto.cpp",
   "file": "C:/dev/comfyc/comfyc/src/dialogs/goto.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/dialogs/goto.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\editor\\editor.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\editor\\editor.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\editor\\editor.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\editor\\editor.cpp",
   "file": "C:/dev/comfyc/comfyc/src/editor/editor.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/editor/editor.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\menubar\\menubar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\menubar\\menubar.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\menubar\\menubar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\menubar\\menubar.cpp",
   "file": "C:/dev/comfyc/comfyc/src/menubar/menubar.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/menubar/menubar.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\menubar\\recent.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\menubar\\recent.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\menubar\\recent.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\menubar\\recent.cpp",
   "file": "C:/dev/comfyc/comfyc/src/menubar/recent.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/menubar/recent.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\statusbar\\statusbar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\statusbar\\statusbar.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\statusbar\\statusbar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\statusbar\\statusbar.cpp",
   "file": "C:/dev/comfyc/comfyc/src/statusbar/statusbar.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/statusbar/statusbar.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\titlbar\\titlebar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\titlbar\\titlebar.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -g -std=c++20 -o CMakeFiles\\comfyc_core.dir\\src\\titlbar\\titlebar.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\titlbar\\titlebar.cpp",
   "file": "C:/dev/comfyc/comfyc/src/titlbar/titlebar.cpp",
   "output": "CMakeFiles/comfyc_core.dir/src/titlbar/titlebar.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\include -g -std=c++20 -o CMakeFiles\\comfyc.dir\\src\\main.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\main.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\include -g -std=c++20 -o CMakeFiles\\comfyc.dir\\src\\main.cpp.obj -c C:\\dev\\comfyc\\comfyc\\src\\main.cpp",
   "file": "C:/dev/comfyc/comfyc/src/main.cpp",
   "output": "CMakeFiles/comfyc.dir/src/main.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\app.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\app.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/app.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\app.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\app.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/app.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/app.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\window.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\window.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/window.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\window.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\window.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/window.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/window.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\renderer.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\renderer.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/renderer.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\renderer.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\renderer.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/renderer.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/renderer.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\draw.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\draw.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/draw.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\draw.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\draw.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/draw.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/draw.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\font.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\font.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/font.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\font.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\font.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/font.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/font.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\ui.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\ui.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/ui.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\ui.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\ui.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/ui.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/ui.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\input.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\input.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/input.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\input.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\input.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/input.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/input.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\box.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\box.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/box.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\box.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\box.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/box.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/box.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\css.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\css.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/css.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\css.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\css.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/css.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/css.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\color.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\color.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/color.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\color.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\color.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/color.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/color.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\motion.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\motion.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/motion.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\motion.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\motion.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/motion.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/motion.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\image.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\image.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/image.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\image.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\image.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/image.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/image.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\file.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\file.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/file.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\file.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\file.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/file.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/file.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\text.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\text.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/text.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\text.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\text.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/text.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/text.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\part.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\part.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/part.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\part.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\part.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/part.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/part.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\icon.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\src\\icon.cpp",
-  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/dcf179af393ed3809f9f99d3eca4d1f7ed991981/src/icon.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\src\\icon.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\src\\icon.cpp",
+  "file": "C:/dev/comfyc/comfyc/.stoke/packages/cx-cpp/gui/0ed9ee9faddce06d416ba91a94c61fa39cdf5473/src/icon.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/src/icon.cpp.obj"
 },
 {
   "directory": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\dcf179af393ed3809f9f99d3eca4d1f7ed991981\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\cx_gui_icons.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\stoke\\cx-cpp\\gui\\cx_gui_icons.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.EXE  -IC:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\include -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-build\\include-revision -IC:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\_deps\\sdl3-src\\include -isystem C:\\dev\\comfyc\\comfyc\\.stoke\\packages\\cx-cpp\\gui\\0ed9ee9faddce06d416ba91a94c61fa39cdf5473\\third_party -g -std=c++20 -Wall -Wextra -o CMakeFiles\\cx_gui.dir\\cx_gui_icons.cpp.obj -c C:\\dev\\comfyc\\comfyc\\.stoke\\build\\debug\\stoke\\cx-cpp\\gui\\cx_gui_icons.cpp",
   "file": "C:/dev/comfyc/comfyc/.stoke/build/debug/stoke/cx-cpp/gui/cx_gui_icons.cpp",
   "output": "stoke/cx-cpp/gui/CMakeFiles/cx_gui.dir/cx_gui_icons.cpp.obj"
 },

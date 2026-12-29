@@ -18,6 +18,7 @@ static bool writeTab(Ui& ui, int idx, const std::string& path) {
     TabBar tabs = ui.findTabBar("tabs");
     tabs.setData(idx, path);
     tabs.setDirty(idx, false);
+    ui.findPages("documents").findTextarea(idx).setSaved();
     return true;
 }
 

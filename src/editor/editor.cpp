@@ -15,7 +15,7 @@ void newTab(Ui& ui) {
     page.setFontSize(first.getFontSize());
 }
 
-static void makeDirty(Ui& ui) { ui.findTabBar("tabs").setDirty(ui.getIndex("documents"), true); }
+static void makeDirty(Ui& ui) { ui.findTabBar("tabs").setDirty(ui.getIndex("documents"), ui.findPages("documents").findTextarea(nullptr).getModified()); }
 
 Component editor() {
     return Component(

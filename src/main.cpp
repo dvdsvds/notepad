@@ -10,10 +10,11 @@ using namespace cx::gui;
 
 int main () {
     App notepad("NotePad", 1600, 1000);
-    notepad.watchStyle("style/style.css");    
+    if (!notepad.watchStyle("style/style.css")) std::puts("style note found");
+
     notepad.add(titlebar());
-    notepad.add(menubar());
     notepad.add(editor());
+    notepad.add(menubar());
     notepad.add(findBar());
     notepad.add(goToDialog());
     notepad.add(statusBar());

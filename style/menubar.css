@@ -1,27 +1,28 @@
 menubar {
     padding: 2px 4px;
     gap: 2px;
-    background: #f3f3f3;
-    border-bottom: 1px solid #e5e5e5;
+    background: var(--raised);
+    border-bottom: 1px solid var(--border);
 }
 
 menu {
     padding: 4px 10px;
     border-radius: 4px;
     font-size: 20px;
+    color: var(--text);
 }
 
 menu:hover {
-    background: #e6e6e6;
+    background: var(--hover);
 }
 
 menu::popup {
     min-width: 240px;
     padding: 4px;
-    background: #f9f9f9;
-    border: 1px solid #dcdcdc;
+    background: var(--raised);
+    border: 1px solid var(--active);
     border-radius: 8px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
 }
 
 item {
@@ -29,22 +30,24 @@ item {
     gap: 12px;
     border-radius: 4px;
     font-size: 20px;
+    color: var(--text);
 }
 
 item:hover {
-    background: #ebebeb;
+    background: var(--active);
+    color: var(--text);
 }
 
 item:disabled {
-    color: #a0a0a0;
+    color: #5a5a5a;
 }
 
 item::shortcut {
-    color: #6e6e6e;
+    color: var(--muted);
     font-size: 13px;
 }
 
-item:disabled::shortcut { color: #b8b8b8; }
-item::arrow { color: #6e6e6e; }
+item:disabled::shortcut { color: #4a4a4a; }
+item::arrow { color: var(--muted); }
 item::mark { color: transparent; }
 item:checked::mark { color: currentColor; }

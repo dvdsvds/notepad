@@ -1,4 +1,7 @@
-statusbar { 
+statusbar {
     gap: 16px;
     padding: 4px 12px;
+    background: var(--raised);
+    border-top: 1px solid var(--border);
+    color: var(--muted);
 }

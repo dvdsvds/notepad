@@ -2,5 +2,5 @@ packages = "project"
 
 [dependencies."cx-cpp/gui"]
 tag = "main"
-commit = "dcf179af393ed3809f9f99d3eca4d1f7ed991981"
+commit = "0ed9ee9faddce06d416ba91a94c61fa39cdf5473"
 
